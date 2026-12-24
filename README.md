@@ -1,6 +1,6 @@
 ==============================================================================
                          C.I.N.D.E.R. — SOLOMON
-                     DESKTOP v217 | PLAYER README
+                     DESKTOP v218 | PLAYER README
                         ICKULUS Software, LLC
 ==============================================================================
 
@@ -35,12 +35,12 @@ WINDOWS INSTALLER
   for portable EXE use, integrity checks and installation diagnostics.
 
   1. Locate the v175 Windows setup executable, normally named
-     CINDER_2.17.0_x64-setup.exe. The exact filename may vary.
+     CINDER_2.18.0_x64-setup.exe. The exact filename may vary.
   2. Double-click the setup executable.
   3. Follow the installation prompts.
   4. Launch C.I.N.D.E.R. from the Windows Start menu or desktop shortcut, if one
      was created.
-  5. Confirm that the main menu displays SOLOMON v217 Desktop.
+  5. Confirm that the main menu displays SOLOMON v218 Desktop.
 
 If you have received an already-built CINDER.exe rather than an installer, open
 that executable. Keep any accompanying application files together.
@@ -109,7 +109,7 @@ skip the internet connection checks. Remote players cannot join LOCAL ONLY.
 3. HOSTING AND JOINING AN INTERNET GAME
 ==============================================================================
 
-IMPORTANT: All players must run v217 (network protocol 217). Internet multiplayer
+IMPORTANT: All players must run v218 (network protocol 218). Internet multiplayer
 requires working internet access on the participating computers. No IP address,
 manual Node server, or router port forwarding is normally necessary.
 
@@ -135,7 +135,7 @@ must be filled. Computers are ready automatically.
 
 JOINING PLAYER INSTRUCTIONS
 
-  1. Open C.I.N.D.E.R. v217 on your own computer.
+  1. Open C.I.N.D.E.R. v218 on your own computer.
   2. Enter your callsign and click INTERNET / LAN MULTIPLAYER.
   3. Ensure the connection method is not OFFLINE.
   4. Enter the host's code in ROOM CODE and click JOIN (not HOST ROOM).
@@ -322,7 +322,7 @@ NAVAL COMBAT (v167)
   - Each sub has 6 torpedoes, battleships have 1,500 shells (100 per salvo), carriers 6 sorties.
     Select a friendly anchor for reload. No nuclear stockpile is consumed.
     Naval attacks consume one turn action; deploy during preparation or your turn
-    using the same ready rules as other units. all players must use v217.
+    using the same ready rules as other units. all players must use v218.
 
 AIRBORNE OUTPOSTS (v156)
   1. Select your operational airbase on the map (optional: otherwise the
@@ -718,7 +718,7 @@ Spy plane / fighter: 2 HP. AWACS / sub: 3 HP. Carrier / other ship: 4 HP. Battle
 Missile and bomber strikes that hit roll a D6 and remove that many HP (v215).
 All other successful attacks remove one HP. Units are only destroyed at zero HP.
 Damage persists through rearming, and current/max HP is shown on the map.
-all players must use v217.
+all players must use v218.
 
 V162 — CARRIER FIGHTER LAUNCHES
 Select a friendly carrier, press FIGHTER, then select a patrol location.
@@ -815,7 +815,7 @@ V177 — C.I.N.D.E.R. branding and SOLOMON command AI. Gameplay and network prot
 V178 — Dark startup and compact command buttons. Gameplay is unchanged.
 
 V179 — PRODUCTION ORDERS & FACTORIES
-All players must run v217 (network protocol 217).
+All players must run v218 (network protocol 218).
 Production choices refresh each round or 60-second real-time cycle.
 Open PRODUCTION ORDERS via PRODUCTION or PANELS. Select a dock, airbase
 or factory's product, or repair. LOCATE zooms to the facility; HIDE closes
@@ -839,12 +839,12 @@ Command buttons reflow to fit the chosen width.
 Hide or detach a column to give its space back to the map. Floating windows
 retain their existing individual resize, font and transparency controls.
 Russia is red across the date line in both classic and quadrant map views.
-Network protocol 217 is required; all players must use v217.
+Network protocol 218 is required; all players must use v218.
 
 V181 — PRODUCTION ORDERS
 Production orders appear only once a match has started and production is
 available. The main menu and lobby remain clear. Use PRODUCTION to reopen
-the orders during a match. Network protocol 217 is required.
+the orders during a match. Network protocol 218 is required.
 
 V182 — DOCKABLE PRODUCTION ORDERS
 The automatic production popup has been removed. Select PRODUCTION to
@@ -876,7 +876,7 @@ can hit subs, battleships and carriers; water, range and ammo rules apply.
 Select a battleship and press LAY MINE. Each carries five mines; each command
 may have ten active as of v187. Mines trigger only on enemy naval craft and remove one HP.
 Return to a live friendly depot to reload. Each mine costs one combat action
-in turn mode. All multiplayer participants must use v217.
+in turn mode. All multiplayer participants must use v218.
 
 V187 — BATTLESHIPS AND AI DEPLOYMENT
 Battleships carry 1,500 shells, five mines and their existing SAM stocks.
@@ -886,7 +886,7 @@ Select a battleship, then an eligible visible coastal city, SAM, radar,
 mobile radar, airstrip or established outpost and click again to fire.
 City infrastructure has three HP; conventional city disablement adds no
 nuclear fallout or direct population loss. AI deployments vary each match.
-All multiplayer participants must run v217.
+All multiplayer participants must run v218.
 
 V188 — CONTEXT ORDERS AND LOCAL CONSTRUCTION
 Right-click your unit to open its commands. If icons overlap, select the exact unit from the list. Right-click empty map or use ORDERS for construction and general commands. Right-drag still pans; left-click select, target, fire still works. Restore any hidden sidebar panel with PANELS (docked, floating or second monitor). Once an outpost is established or a city occupied, right-click the outpost and choose Build local factory, then click clear land inside its control ring. Right-click the factory to manufacture and deploy a local SAM, fixed radar or mobile radar kit. Airfields and reactors use a free local factory production cycle. A homeland kit cannot build in an occupied area and vice versa. Destroyed or critical factories or lost outposts prevent further forward construction.
@@ -964,10 +964,10 @@ Selection, range and combat mechanics are unchanged.
 
 v199 WORLD MAP: Orange country names and at least one playable city per listed country. Zoom in to reveal crowded labels; map label settings still control the display.
 
-COUNTRY CONQUEST (v217)
+COUNTRY CONQUEST (v218)
 Destroy the game capital and all hostile fixed installations in a country, or occupy all surviving cities and clear all hostile fixed installations. The country changes to your command color. Capitals use ordinary city colors and have a hover tooltip. Hidden hostile installations still prevent conquest, and they stay hidden until your own sensors find them. The message log tells you when a country has not fallen because of them. Scout it, or fire blind: once no enemy city is left to target there, select a silo, submarine or air base, click the country, then click the same spot again. The shot goes to the hidden installation nearest your click. If no city survives, you can also take the country with an AIR DROP on its land or on the ruined city, once hostile installations there are destroyed. Use the combat log to see the ownership announcement. Moving ships and aircraft do not count as fixed installations.
 
-SMALL-COUNTRY MAP DETAIL (v217)
+SMALL-COUNTRY MAP DETAIL (v218)
 Ctrl + mouse wheel, MAP + or pinch zoom up to 512x. At 3x and above, city and capital markers stay compact; at 8x the city dots become hollow to reveal country borders. Use FIT to return to the full map. The new geographic outlines are included offline.
 
 COMPLETE WORLD ATLAS (v203)
@@ -989,17 +989,25 @@ existing city. The target-lock ring identifies the selected location. Click
 again to fire. Friendly, destroyed or unavailable cities cannot be selected.
 Empty islands without an eligible nearby city are not independent targets.
 
-MENU AND PERFORMANCE (v217)
+MENU AND PERFORMANCE (v218)
 Confirm MENU to return to the fully styled CINDER lobby. A dark loading
 screen covers the reset so the earlier layout cannot flash. The map uses
 less redraw work during hover, panning and ordinary play; the world atlas,
 zoom, ownership and rules remain the same.
 
-COMPACT OUTPOSTS (v217)
+COMPACT OUTPOSTS (v218)
 Outpost markers keep the same size at every zoom, including in very small
 countries. An outpost at a city is drawn beside it with a short line: click the
 city dot to target the city, or the marker to target the outpost. An enemy
 outpost whose city is labelled HELD BY can always be seen and fired on.
+
+TINY ISLANDS AND REBUILT CITIES (v218)
+Destroying the city on a tiny island country no longer takes the island. Land an
+AIR DROP (or CAPTURE CITY while the city stands) and clear any enemy installations.
+An outpost within 5 map units of a destroyed city in the same country rebuilds it
+under its old name after 60 seconds, or in the next round of a turn-based match,
+if the outpost survives. The city has 3 HP and the outpost becomes its garrison.
+Right-click the outpost to see the time left. Computer commands do not rebuild.
 
 SMALL ISLANDS (v217)
 Zoom in until the island fills part of the map, then place factories, airstrips,
@@ -1010,11 +1018,11 @@ or battery says another unit is too close, zoom in further.
 Right-click an outpost for HP and construction orders. The former range ring is visual only and is
 removed; the actual construction radius has not changed.
 
-RESPONSIVE LOBBY (v217)
+RESPONSIVE LOBBY (v218)
 The simulation stays idle until you begin a match. Fill all slots with humans
 or computers, select READY, and START GAME. No changes to readiness rules.
 
-GAMEPLAY PERFORMANCE AND COUNTRY SELECTION (v217)
+GAMEPLAY PERFORMANCE AND COUNTRY SELECTION (v218)
   Click an enemy city, orange country label, or country land at any zoom.
   Land selects an eligible city in that country; country labels prefer the
   capital. Confirm the highlighted target, then click again to fire.
@@ -1022,7 +1030,7 @@ GAMEPLAY PERFORMANCE AND COUNTRY SELECTION (v217)
   detail returns as you zoom in. Steady screen effects reduce map glow and
   fallout blur; Cinematic restores them. Game ownership and visibility rules apply.
 
-CACHED TERRAIN AND PERFORMANCE (v217)
+CACHED TERRAIN AND PERFORMANCE (v218)
   The detailed map is rendered in a cached background, independently
   of moving units. Settings > Show performance readout displays FPS,
   longest frame, terrain paints and tile builds; disable when finished.
@@ -1030,7 +1038,7 @@ CACHED TERRAIN AND PERFORMANCE (v217)
 MISSILE FIX AND SMOOTHER PLAY (v211)
   Silos that showed [0 WH] at the start of a match and would not fire are
   fixed for every command, in 2-player and 4-player games. All players in
-  a network game need v217.
+  a network game need v218.
   The map, buttons and target selection respond faster, most noticeably
   when several missiles are in flight. Rules, units and graphics are
   unchanged, except that radar sweep lines now turn around their radar.
