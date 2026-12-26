@@ -1,6 +1,6 @@
 ==============================================================================
                          C.I.N.D.E.R. — SOLOMON
-                     DESKTOP v219 | PLAYER README
+                     DESKTOP v220 | PLAYER README
                         ICKULUS Software, LLC
 ==============================================================================
 
@@ -31,23 +31,23 @@ CONTENTS
 
 WINDOWS INSTALLER
 
-  v175 includes the offline WebView2 installer. See INSTALL-README.txt
-  for portable EXE use, integrity checks and installation diagnostics.
+  The setup EXE and the portable ZIP both include everything the game needs.
+  See INSTALL-README.txt for integrity checks and installation diagnostics.
 
-  1. Locate the v175 Windows setup executable, normally named
-     CINDER_2.19.0_x64-setup.exe. The exact filename may vary.
+  1. Locate the v220 Windows setup executable, normally named
+     CINDER_2.20.0_x64-setup.exe. The exact filename may vary.
   2. Double-click the setup executable.
   3. Follow the installation prompts.
   4. Launch C.I.N.D.E.R. from the Windows Start menu or desktop shortcut, if one
      was created.
-  5. Confirm that the main menu displays SOLOMON v219 Desktop.
+  5. Confirm that the main menu displays SOLOMON v220 Desktop.
 
-If you have received an already-built CINDER.exe rather than an installer, open
-that executable. Keep any accompanying application files together.
+If you received the portable ZIP instead, extract the whole ZIP, then run
+CINDER.exe from the extracted folder. Keep the WebView2 folder beside it.
 
-The Windows desktop game uses Microsoft Edge WebView2 Runtime. It is normally
-already present on Windows 11. If Windows reports that WebView2 is missing,
-install the official Microsoft WebView2 Runtime or contact the distributor.
+The game uses Microsoft WebView2, which most Windows 10 and 11 PCs already have.
+If yours does not, the game installs its own included copy when you click OK.
+You do not need to download anything.
 
 For developers distributing the installer: the build normally copies its
 products to release\. The original NSIS setup file can also be found under
@@ -135,7 +135,7 @@ must be filled. Computers are ready automatically.
 
 JOINING PLAYER INSTRUCTIONS
 
-  1. Open C.I.N.D.E.R. v219 on your own computer.
+  1. Open C.I.N.D.E.R. v220 on your own computer.
   2. Enter your callsign and click INTERNET / LAN MULTIPLAYER.
   3. Ensure the connection method is not OFFLINE.
   4. Enter the host's code in ROOM CODE and click JOIN (not HOST ROOM).
