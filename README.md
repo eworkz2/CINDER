@@ -1,6 +1,6 @@
 ==============================================================================
                          C.I.N.D.E.R. — SOLOMON
-                     DESKTOP v220 | PLAYER README
+                     DESKTOP v221 | PLAYER README
                         ICKULUS Software, LLC
 ==============================================================================
 
@@ -34,13 +34,13 @@ WINDOWS INSTALLER
   The setup EXE and the portable ZIP both include everything the game needs.
   See INSTALL-README.txt for integrity checks and installation diagnostics.
 
-  1. Locate the v220 Windows setup executable, normally named
-     CINDER_2.20.0_x64-setup.exe. The exact filename may vary.
+  1. Locate the v221 Windows setup executable, normally named
+     CINDER_2.21.0_x64-setup.exe. The exact filename may vary.
   2. Double-click the setup executable.
   3. Follow the installation prompts.
   4. Launch C.I.N.D.E.R. from the Windows Start menu or desktop shortcut, if one
      was created.
-  5. Confirm that the main menu displays SOLOMON v220 Desktop.
+  5. Confirm that the main menu displays SOLOMON v221 Desktop.
 
 If you received the portable ZIP instead, extract the whole ZIP, then run
 CINDER.exe from the extracted folder. Keep the WebView2 folder beside it.
@@ -135,7 +135,7 @@ must be filled. Computers are ready automatically.
 
 JOINING PLAYER INSTRUCTIONS
 
-  1. Open C.I.N.D.E.R. v220 on your own computer.
+  1. Open C.I.N.D.E.R. v221 on your own computer.
   2. Enter your callsign and click INTERNET / LAN MULTIPLAYER.
   3. Ensure the connection method is not OFFLINE.
   4. Enter the host's code in ROOM CODE and click JOIN (not HOST ROOM).
@@ -1000,6 +1000,31 @@ Outpost markers keep the same size at every zoom, including in very small
 countries. An outpost at a city is drawn beside it with a short line: click the
 city dot to target the city, or the marker to target the outpost. An enemy
 outpost whose city is labelled HELD BY can always be seen and fired on.
+
+NEW IN v221
+TRAINING MISSION: the first button on the main menu. Eight short steps teach you to
+move the map, place a radar, fire, land troops and take a country. SOLOMON holds
+its fire until you finish. You can then fight on from there.
+
+COUNTRY STATUS: click any country. The card lists what is left before it is yours
+and what to do next. Enemy forces you have not scouted are not named. ESC closes it.
+
+SAVED GAMES (solo only): press SAVE in the top bar. The game also saves itself every
+minute and when you leave. Continue from SINGLE PLAYER on the main menu. You can
+keep 8 saved games. Bombers in the air return to base; missiles in flight are lost.
+
+SOLOMON DIFFICULTY (solo only):
+  EASY    slower, and does not single you out.
+  NORMAL  the same opponent as before.
+  HARD    attacks more often, keeps radar planes up, finishes countries it has
+          weakened, guards its largest capital and rebuilds cities.
+
+MAP LABELS: zoomed out, the map names only large countries and the biggest cities,
+and shows HP only for damaged units. Zoom in for every label. To always show them
+all, open SETTINGS and clear "Fewer labels when zoomed out".
+
+WATCH THE WAR: when a game ends, replay it on the map with a timeline of who took
+what. COPY SUMMARY copies the timeline so you can paste it to friends.
 
 FLIGHT PATHS (v219)
 AWACS, spy planes and bombers fly the shortest way to where you send them. If that
