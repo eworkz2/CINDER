@@ -1,6 +1,6 @@
 ==============================================================================
                          C.I.N.D.E.R. — SOLOMON
-                     DESKTOP v223 | PLAYER README
+                     DESKTOP v224 | PLAYER README
                         ICKULUS Software, LLC
 ==============================================================================
 
@@ -34,13 +34,13 @@ WINDOWS INSTALLER
   The setup EXE and the portable ZIP both include everything the game needs.
   See INSTALL-README.txt for integrity checks and installation diagnostics.
 
-  1. Locate the v223 Windows setup executable, normally named
-     CINDER_2.23.0_x64-setup.exe. The exact filename may vary.
+  1. Locate the v224 Windows setup executable, normally named
+     CINDER_2.24.0_x64-setup.exe. The exact filename may vary.
   2. Double-click the setup executable.
   3. Follow the installation prompts.
   4. Launch C.I.N.D.E.R. from the Windows Start menu or desktop shortcut, if one
      was created.
-  5. Confirm that the main menu displays SOLOMON v223 Desktop.
+  5. Confirm that the main menu displays SOLOMON v224 Desktop.
 
 If you received the portable ZIP instead, extract the whole ZIP, then run
 CINDER.exe from the extracted folder. Keep the WebView2 folder beside it.
@@ -109,7 +109,7 @@ skip the internet connection checks. Remote players cannot join LOCAL ONLY.
 3. HOSTING AND JOINING AN INTERNET GAME
 ==============================================================================
 
-IMPORTANT: All players must run v223 (network protocol 223). Internet multiplayer
+IMPORTANT: All players must run v224 (network protocol 224). Internet multiplayer
 requires working internet access on the participating computers. No IP address,
 manual Node server, or router port forwarding is normally necessary.
 
@@ -135,7 +135,7 @@ must be filled. Computers are ready automatically.
 
 JOINING PLAYER INSTRUCTIONS
 
-  1. Open C.I.N.D.E.R. v223 on your own computer.
+  1. Open C.I.N.D.E.R. v224 on your own computer.
   2. Enter your callsign and click INTERNET / LAN MULTIPLAYER.
   3. Ensure the connection method is not OFFLINE.
   4. Enter the host's code in ROOM CODE and click JOIN (not HOST ROOM).
@@ -1001,6 +1001,16 @@ countries. An outpost at a city is drawn beside it with a short line: click the
 city dot to target the city, or the marker to target the outpost. An enemy
 outpost whose city is labelled HELD BY can always be seen and fired on.
 
+NEW IN v224
+ONLY SILOS AND REACTORS ARE PRESET. This now applies to every side: the USA, the
+USSR and all four 4-player commands. You place everything else yourself.
+- Radar, SAMs and airstrips: right-click the map, choose one, click the spot.
+- Subs and ships: right-click one of your anchor depots.
+- Build an airstrip early. Bombers, fighters, AWACS and air drops need one.
+Computer opponents deploy their own forces when the war starts. The old extra Soviet
+radars, SAM sites, naval bases and subs are gone from every game.
+ALL PLAYERS IN A NETWORK GAME NEED v224.
+
 NEW IN v223
 USSR STARTS CLEAR: when you play the USSR, no radars, SAM sites, naval bases, air
 bases or submarines are placed for you. Put them where you want them: 5 radars,
@@ -1016,7 +1026,7 @@ controlled, and they are gone. Right-click a friendly anchor depot to place
 your own four, the same as every other side. Move them with FLEET or MOVE.
 
 NEW IN v221
-TRAINING MISSION: the first button on the main menu. Eight short steps teach you to
+TRAINING MISSION: the first button on the main menu. Nine short steps teach you to
 move the map, place a radar, fire, land troops and take a country. SOLOMON holds
 its fire until you finish. You can then fight on from there.
 
@@ -1088,4 +1098,4 @@ MISSILE FIX AND SMOOTHER PLAY (v211)
   unchanged, except that radar sweep lines now turn around their radar.
   If a silo or city is covered by a floating panel such as COMBAT LOG,
   drag the panel aside; clicks on a panel do not reach the map.
-E
+09
