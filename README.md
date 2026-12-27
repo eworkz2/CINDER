@@ -1,6 +1,6 @@
 ==============================================================================
                          C.I.N.D.E.R. — SOLOMON
-                     DESKTOP v221 | PLAYER README
+                     DESKTOP v222 | PLAYER README
                         ICKULUS Software, LLC
 ==============================================================================
 
@@ -34,13 +34,13 @@ WINDOWS INSTALLER
   The setup EXE and the portable ZIP both include everything the game needs.
   See INSTALL-README.txt for integrity checks and installation diagnostics.
 
-  1. Locate the v221 Windows setup executable, normally named
-     CINDER_2.21.0_x64-setup.exe. The exact filename may vary.
+  1. Locate the v222 Windows setup executable, normally named
+     CINDER_2.22.0_x64-setup.exe. The exact filename may vary.
   2. Double-click the setup executable.
   3. Follow the installation prompts.
   4. Launch C.I.N.D.E.R. from the Windows Start menu or desktop shortcut, if one
      was created.
-  5. Confirm that the main menu displays SOLOMON v221 Desktop.
+  5. Confirm that the main menu displays SOLOMON v222 Desktop.
 
 If you received the portable ZIP instead, extract the whole ZIP, then run
 CINDER.exe from the extracted folder. Keep the WebView2 folder beside it.
@@ -135,7 +135,7 @@ must be filled. Computers are ready automatically.
 
 JOINING PLAYER INSTRUCTIONS
 
-  1. Open C.I.N.D.E.R. v221 on your own computer.
+  1. Open C.I.N.D.E.R. v222 on your own computer.
   2. Enter your callsign and click INTERNET / LAN MULTIPLAYER.
   3. Ensure the connection method is not OFFLINE.
   4. Enter the host's code in ROOM CODE and click JOIN (not HOST ROOM).
@@ -1000,6 +1000,12 @@ Outpost markers keep the same size at every zoom, including in very small
 countries. An outpost at a city is drawn beside it with a short line: click the
 city dot to target the city, or the marker to target the outpost. An enemy
 outpost whose city is labelled HELD BY can always be seen and fired on.
+
+NEW IN v222
+USSR AND EASTCOM SUBMARINES: a player on this side used to see four submarines
+already at sea that could not be moved or fired. They were leftovers that no one
+controlled, and they are gone. Place your own four with PLACE SUB at a friendly
+anchor depot, the same as every other side. Move them with FLEET or MOVE.
 
 NEW IN v221
 TRAINING MISSION: the first button on the main menu. Eight short steps teach you to
